@@ -1,0 +1,35 @@
+# Dependency directories
+/vendor/
+/node_modules/
+
+# Environment files
+.env
+
+# IDE/editor directories
+/.idea/
+/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and generated files
+*.log
+npm-debug.log*
+
+# PHPStorm
+/.phpstorm.meta.php
+
+# Composer
+composer.lock
+
+# XAMPP / local files to avoid
+xampp-control.ini
+
+# Ignore build artifacts
+/dist/
+/build/
+
+# Others
+.sass-cache/
+.cache/
