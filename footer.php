@@ -1,3 +1,74 @@
+  
+  <style>
+
+
+
+/* 🌐 Floating Social Icons Container */
+.social-floating {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 9999;
+}
+
+/* 🔘 Base Icon Style */
+.social-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 22px;
+  text-decoration: none;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    filter 0.25s ease;
+}
+
+/* 🟢 WhatsApp */
+.social-icon.whatsapp {
+  background: #25d366;
+}
+
+/* 🔵 Email */
+.social-icon.email {
+  background: #2563eb;
+}
+
+/* 📞 Phone */
+.social-icon.phone {
+  background: #D97E11;
+}
+
+/* ✨ Hover Effect */
+.social-icon:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+  filter: brightness(1.1);
+}
+
+/* 📱 Mobile Adjustment */
+@media (max-width: 480px) {
+  .social-icon {
+    width: 46px;
+    height: 46px;
+    font-size: 20px;
+  }
+
+  .social-floating {
+    right: 12px;
+    bottom: 12px;
+  }
+}
+
+
+  </style>
+  
   <footer class="site-footer">
       <div class="footer-top">
         <div class="container footer-grid">
@@ -37,7 +108,7 @@
                 <li><a href="#industries">Industries We Serve</a></li>
                 <li><a href="gallery.html">Gallery</a></li>
                 <li><a href="video.html">Videos</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
               </ul>
             </div>
 
@@ -98,7 +169,72 @@
           </span>
         </div>
       </div>
+
+
+
+
+
+
     </footer>
+
+
+
+
+
+
+
+    <!-- 🌐 Floating Social Icons -->
+    <div class="social-floating">
+      <!-- ✅ WhatsApp -->
+      <a
+        href="https://api.whatsapp.com/send?phone=918199000995&text=Hello%20Viva%20Exim!"
+        target="_blank"
+        class="social-icon whatsapp"
+        title="Chat on WhatsApp"
+      >
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <!-- ✅ Email -->
+      <a
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=Malhotra.techno@gmail.com"
+        target="_blank"
+        class="social-icon email"
+        title="Send Email"
+      >
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+
+      <!-- ✅ Phone (with popup fallback) -->
+      <a
+        href="tel:+918199000995"
+        class="social-icon phone"
+        id="callBtn"
+        title="Call Us"
+      >
+        <i class="fa-solid fa-phone"></i>
+      </a>
+    </div>
+
+    <script>
+      const callBtn = document.getElementById("callBtn");
+
+      if (callBtn) {
+        callBtn.addEventListener("click", function (event) {
+          // Check if device looks like mobile
+          const isMobile = /Mobi|Android|iPhone|iPad|iPod/i.test(
+            navigator.userAgent
+          );
+
+          if (!isMobile) {
+            // Stop the tel: link on desktop
+            event.preventDefault();
+            alert("Please call us at +91-8199000995.");
+          }
+        });
+      }
+    </script>
+
 
     <!-- ========== SCRIPTS ========== -->
     <script>
